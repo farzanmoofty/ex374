@@ -1,0 +1,20 @@
+---
+- name: EX374 first AAP job
+  hosts: localhost
+  gather_facts: false
+
+  tasks:
+    - name: Verify Ansible execution
+      ansible.builtin.debug:
+        msg: "Hello Farzan, AAP execution is working"
+
+    - name: Display Ansible version
+      ansible.builtin.debug:
+        var: ansible_version
+
+    - name: Verify localhost connection
+      ansible.builtin.ping:
+
+
+
+
